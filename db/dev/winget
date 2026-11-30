@@ -290,7 +290,6 @@ w:Synthesia.Synthesia
 w:SouthboundSoftware.Matteshot
 w:Skillbrains.Lightshot
 w:Sandip124.BatteryNotifier
-w:S3Drive.S3Drive
 w:Streamlabs.Streamlabs
 w:SergeySerkov.TagScanner
 w:SuperSmashing.Blink
@@ -5161,6 +5160,7 @@ w:Microsoft.PowerBIReportBuilder
 w:Microsoft.IdFix
 w:Microsoft.RemoteDesktopMMRService
 w:Microsoft.LAPS
+w:Microsoft.msmpisdk
 w:Microsoft.UpdateAssistant
 w:Microsoft.IntuneWSLPlugin
 w:Microsoft.AdministrativeTemplates
