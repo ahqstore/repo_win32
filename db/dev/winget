@@ -404,6 +404,7 @@ w:StandBySoft.MOOSProjectViewer
 w:Starpine.Screenbox
 w:ScreamingFrog.LogFileAnalyser
 w:ScreamingFrog.SEOSpider
+w:Snipocket.Snipocket
 w:Steady.Steady
 w:SocioProphet.Noetica
 w:SteffenBruentjen.EurKEY
@@ -1133,6 +1134,7 @@ w:ActiveDirectoryPro.ADProToolkit
 w:AngusJohnson.PDFTKBuilder
 w:AngusJohnson.ResourceHacker
 w:Axosoft.GitKraken
+w:ais7896_hue.KyteView
 w:ais7896_hue.KyteRename
 w:AltDrag.AltDrag
 w:AnalogWay.EdidEditor
@@ -1331,6 +1333,7 @@ w:Wiesemann_Theis.Com_PnP
 w:Wiesemann_Theis.USB_Redirector
 w:wxhcore.BumbleHive
 w:Wondermove.SkuberPlusClient
+w:Whiparc.CLI
 w:Waterfox.Waterfox
 w:Waterfox.WaterfoxClassic
 w:Wasmer.Wasmer
@@ -2409,7 +2412,6 @@ w:PaulWoolcock.SyncOutlookandGooglecalendars
 w:PDFsam.PDFsam
 w:PrestoSoft.ExamDiff
 w:PhilBerndt.GPTranslate
-w:PROJECTTEAMFORYOU.WindowLayout
 w:PA7LIM.Doozy
 w:PA7LIM.BlueDV
 w:pmqueiroz.Nova
@@ -2486,6 +2488,7 @@ w:PassMark.OSForensics
 w:prsyahmi.WicHeic
 w:ProjectTeamForYou.OmniDesk
 w:ProjectTeamForYou.CHATDA
+w:ProjectTeamForYou.WindowLayout
 w:Psynect.OmniMend
 w:ptmrio.phrasevault
 w:PeterStrick.ViVeTool_GUI
@@ -2550,7 +2553,6 @@ w:PicGuard.PicGuard
 w:PaulPacifico.ShutterEncoder
 w:Polyv.PolyvLiveCommunity
 w:Polyv.PolyvDirector
-w:pizzaboxer.Bloxstrap
 w:PingRank.PingRank
 w:PeculiarVentures.Fortify
 w:Psychotoxical.Psysonic
@@ -2624,7 +2626,6 @@ w:pavlobu.deskreen
 w:Codeby.RIGStats
 w:cuzic.awase
 w:CraftEdge.EasyCutStudio
-w:Calibrite.PROFILER
 w:CorsixTH.CorsixTH
 w:CubicSDR.CubicSDR
 w:COPASI.COPASI
@@ -3382,6 +3383,7 @@ w:LukiLabs.Craft
 w:LucidLink.LucidLink
 w:Lightform.LightformCreator
 w:Lakes.SCREENView
+w:LeeorNahum.Diffscroll
 w:Langflow.Langflow
 w:LaurensVanLeer.WinTranscribe
 w:Lascar.WiFiSensorSoftware
@@ -3398,7 +3400,6 @@ w:LovelessCodes.StoryForge
 w:Lumen.Lumen
 w:LiteratureAndLatte.Scapple
 w:LiteratureAndLatte.Scrivener
-w:Lode.LEM10
 w:Lonestill.OnyxLauncher
 w:Lingbao.EasyClaw
 w:LN_Zap.zap
@@ -3531,8 +3532,10 @@ w:LinklyAI.LinklyAI
 w:LuxTrust.LuxTrustMiddleware
 w:lidge_jun.OpenCodex
 w:LRCLIB.LRCGET
+w:lode.LEM10
 w:luizzak.GIFViewer
 w:Lucanepa.OpenVolley
+w:Lucanepa.OpenBeach
 w:Logtalk.Logtalk
 w:Love2d.Love2d
 w:LiquidFiles.LiquidFilesOutlookPlugin
@@ -3735,6 +3738,7 @@ w:DeskRipple.DeskRipple
 w:DrakeetXu.PureWriter
 w:DuoSecurity.DuoDesktop
 w:DNAGenics.DNAKitStudio
+w:DerellLicht.WBigCalc
 w:DerellLicht.PrettyReMark
 w:DavidVKimball.Zeku
 w:Dashlane.Dashlane
@@ -3935,6 +3939,7 @@ w:DTWT.StudioWorld
 w:DiRoots.One
 w:DiRoots.ProSheets
 w:DiRoots.AppManager
+w:DiffusionStudio.Editor
 w:dosa.achu
 w:decipher.Capter
 w:dotenorio.clipboard_manager_electron
@@ -4333,6 +4338,7 @@ w:terrymacdonald.DisplayMagician
 w:TCDev.MicaPDF
 w:tisun2.OofManager
 w:TSDuck.TSDuck
+w:Tented.Tented
 w:ThinkWatchProject.ThinkWatchLite
 w:Thegrideon.AccessForensics
 w:tsouth89.Ceiling
@@ -4646,7 +4652,6 @@ w:XplicitTrust.Agent
 w:xmn.BetterTrumpet
 w:XaoSProject.XaoS
 w:X_T_E_R.Kiki
-w:XuruDragon.XuruVOIPClient
 w:Ximalaya.Ximalaya
 w:Ximalaya.XimalayaLive
 w:xioTechnologies.x_IMU3GUI
@@ -5525,6 +5530,7 @@ w:YuniqueUnic.Callai
 w:Yaksharo.AdviseeDocFiller
 w:Yaak.app
 w:Ytmdesktop.Ytmdesktop
+w:YanicShikokot.FieldInspectPro
 w:YACReader.YACReader
 w:yuh_G.RikkaHub
 w:yetone.Cumora
@@ -5656,6 +5662,7 @@ w:Jellyfin.Server
 w:Joto.FolderMirror
 w:jousse.pomodorolm
 w:jasongin.nvs
+w:JulienBlanchon.Xivly
 w:JRiver.MediaCenter
 w:JessieWadman.SecureDelete
 w:JiaPeng.SlidePace
@@ -5704,6 +5711,7 @@ w:nomacs.nomacs
 w:NetSentinel.NetSentinel
 w:nikolapeja6.WhatSprintIsItWallpaper
 w:Neotys.NeoLoad
+w:NetSecWall.NetSecWall
 w:Notion.NotionCalendar
 w:NumericPath.VectorStyler
 w:NoVirusThanks.SysHardener
