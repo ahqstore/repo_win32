@@ -217,6 +217,7 @@ w:Squirrels.AirParrot3
 w:SmartProjects.IsoBuster
 w:smarciva.smarcivaZIP
 w:Snapmaker.Luban
+w:Sterling.MaxCommander
 w:Steerania.Oryx
 w:SoroushChehresa.UnsplashWallpapers
 w:StreamHush.StreamHush
@@ -697,6 +698,7 @@ w:ArtCraft.SoundCraft
 w:ArtCraft.GridCraft
 w:ArtCraft.WordCraft
 w:ArtCraft.DeckCraft
+w:ArtCraft.CraftLauncher
 w:ANTOrg_Inc.ASCIIEngine
 w:AviSynth.AviSynthPlus
 w:ArashiVisionInc.Insta360Studio
@@ -743,6 +745,7 @@ w:aelassas.Servy
 w:AdrienAllard.FileConverter
 w:androidWG.Corkscrew
 w:aleksandrreva_eng.llm_test_bench
+w:Anode1.AIS
 w:ApSIC.Xbench
 w:Atola.FindandMount
 w:AndreWiethoff.ExactAudioCopy
@@ -1312,6 +1315,7 @@ w:webKing021.Paperlight
 w:Wildix.WildixCollaboration
 w:Wildix.WildixIntegrationService
 w:WilhelmHappe.PDFlight
+w:WilhelmHappe.NetRadio
 w:WiXToolset.WiXToolset
 w:WiXToolset.WiXCLI
 w:WiXToolset.WiXAdditionalTools
@@ -1904,6 +1908,7 @@ w:v2RayTun.Windows
 w:v1k70rk4.HASSAgentNET10
 w:Vinkius.MCPDesktop
 w:vdnp.ProjeYoneticisi
+w:VoodooSoft.CyberLock
 w:VoodooSoft.DefenderUI
 w:VitorPamplona.Amethyst
 w:VGN.VGNHUB
@@ -3873,6 +3878,7 @@ w:dumbasPL.CSGOAccountChecker
 w:DMM.GamePlayer
 w:DISTRHO.Cardinal
 w:Dutchview.Flexwhere
+w:dreamtheater484.Featherweight
 w:dune3d.dune3d
 w:DimitarRadenkov.Pointframe
 w:DimitarRadenkov.SnippingTool
@@ -4776,6 +4782,7 @@ w:OwenMcGirr.UsefulTopmost
 w:OpenTeams.OpenTeams
 w:OSSEC.OSSECAgent
 w:ossia.score
+w:Octelium.Octeliumctl
 w:OISF.Suricata
 w:osquery.osquery
 w:Otgan.CanetaNaTela
@@ -5748,7 +5755,6 @@ w:Jalyro.Convert
 w:jcardama.LeopardWM
 w:julianmb.OpenWinSidecar
 w:JakobHellermann.Atlas
-w:jimman0I.Prune
 w:joadoumie.NBACommandPaletteExtension
 w:JAMSoftware.TreeSize
 w:JAMSoftware.UltraSearch
