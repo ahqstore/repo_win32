@@ -384,6 +384,9 @@ w:Nadeo.TrackManiaUnitedForever
 w:nvisionative.nvQuickSite
 w:NetAtWork.NoSpamProxyOutlookAddin
 w:Noxxider.Holdkey
+w:NTXM.BrowserMini
+w:NTXM.TypeMaster
+w:NTXM.KinoFluxEditor
 w:Nextcloud.NextcloudDesktop
 w:Neokapi.Kapi
 w:NitrokeyGmbH.Nitropy
@@ -838,6 +841,7 @@ w:AETMobileBV.ZORG_IDDesktopApp
 w:AffluentLabs.ZestSSH
 w:AnalogWay.EdidEditor
 w:AMCF.AZERTYGlobal
+w:AbhishekChandra.Blindspot
 w:AgenticAIFoundation.gooseDesktop
 w:AviSynth.AviSynthPlus
 w:Agisoft.TextureDeLighter
@@ -1526,6 +1530,7 @@ w:Maretron.N2KAnalyzer
 w:madisvain.upcount
 w:mdyna.mdyna
 w:mayankgujrathi.vocoflow
+w:Mudlet.Mudlet
 w:MSEndpointMgr.IntuneDebugToolkit
 w:MCHOSE.MCHOSEHUB
 w:maximmax42.CustomRP
@@ -2046,6 +2051,7 @@ w:ownCloud.ownCloudDesktop
 w:Ollama.Ollama
 w:oldj.switchhosts
 w:openwong2kim.wmux
+w:OkuFlow.OkuFlow
 w:OuterWildsMods.OuterWildsModManager
 w:Omnissa.WorkspaceONEIntelligentHub
 w:Omnissa.HorizonClient
@@ -2272,6 +2278,7 @@ w:SoftOrbits.OutlookPSTPasswordRecovery
 w:SoftOrbits.AIPhotoCulling
 w:SoftOrbits.MBOXToPDFConverter
 w:SoftOrbits.PDFPasswordRecovery
+w:SoftOrbits.SketchDrawer
 w:SoftOrbits.IMAPToIMAPEmailMigrationTool
 w:SoftOrbits.CorruptedSSDRecoveryTool
 w:SoftOrbits.PhotoStampRemover
@@ -2477,6 +2484,7 @@ w:SecurityRonin.blazehash
 w:SecurityRonin.timeglyph
 w:SecurityRonin.disk4n6
 w:SecurityRonin.sqlite4n6
+w:StudyFast.Recorder
 w:StefanGhitescu.GitAssistant
 w:SM5BSZ.Linrad
 w:SolimarkLLC.ScribeHold
@@ -2664,6 +2672,7 @@ w:Soulseek.SoulseekQt
 w:SyncTERM.SyncTERM
 w:StreamHush.StreamHush
 w:Solibiz.PCStorageGuard
+w:scarletjess77.Kova
 w:SwiftList.SwiftList
 w:SuperCollider.SuperCollider
 w:strayge.tray_monitor
@@ -3072,6 +3081,7 @@ w:clsid2.mpc_hc
 w:Clickteam.InstallCreator
 w:Clickteam.PatchMaker
 w:Columnar.dbc
+w:ClavisEncryption.ClavisEncrypt
 w:co2lab.Polvo
 w:colibrisec.ojo
 w:coccor.FastPad
@@ -3622,9 +3632,11 @@ w:Konvir.Konvir
 w:KorigamiK.mangu
 w:Keshav_Madhav.Tidewall
 w:Kraken.KrakenDesktop
+w:Kiramei.BAASTauri
 w:kvirc.KVIrc
 w:KandoMenu.Kando
 w:KaufmannNO.ProgrammerDvorak
+w:kz6fittycent.DesktopScriptures
 w:KarlKauc.FreeXmlToolkit
 w:KristenMcWilliam.Nyrna
 w:Keytos.KeytosConnect
@@ -3633,7 +3645,9 @@ w:koprodev.Sumbo
 w:KitLib.Kite
 w:karmanya007.Diorama
 w:KeeWeb.KeeWeb
+w:KeyMetricSoftware.PermissionsReporter
 w:KeyMetricSoftware.FolderSizes
+w:KeyMetricSoftware.DuplicateFileDetective
 w:kbkkb.APISwitch
 w:Kom1sh.MediaChef
 w:kristofferR.IPTVChecker
@@ -5158,6 +5172,7 @@ w:Dualface.Ullage
 w:DZEDSystems.DragonframeLicenseManager
 w:DZEDSystems.Dragonframe
 w:DMS_AI.PrintUtil
+w:deepvibe_eu.DeepVibe
 w:DiRoots.ProSheets
 w:DiRoots.One
 w:DiRoots.AppManager
@@ -5260,6 +5275,7 @@ w:RethunkTech.Mortar
 w:RunMacro.RunMacro
 w:RagnarSir.RagSnip
 w:Relic.Relic
+w:RDCDesign.AudioTester2
 w:RawTherapee.RawTherapee
 w:rootMonsteR.HoldToSpeak
 w:Raise3D.ideaMaker
@@ -5603,6 +5619,7 @@ w:EdrawSoft.EdrawProj
 w:EdrawSoft.EdrawInfo
 w:Eumenes.HOSMeeting
 w:EclipseCommunity.r3dfox
+w:Elospeed.StemMaker
 w:EaseUS.TodoPCTrans
 w:EaseUS.PartitionMaster
 w:EaseUS.RecExperts
@@ -6226,6 +6243,7 @@ w:LANCOM.TrustedAccessClient
 w:LANCOM.LANmonitor
 w:LANCOM.LANconfig
 w:LuigiElleBalotta.AIUsageNET
+w:Lendarixon.LindaProbe
 w:lostdesign.linked
 w:LukaszSwiszcz.Winpinator
 w:LivestreamingTools.Crntly
