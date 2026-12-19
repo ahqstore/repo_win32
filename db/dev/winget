@@ -365,6 +365,7 @@ w:QElectroTech.QElectroTech
 w:QymIsTech.QymCAD
 w:Qisuk.ShortCutTool
 w:QuintonReeves.RedEclipse
+w:Quantum_suite_org.QuantumVault
 w:QuantumMaterials.HanFlowCap
 w:QuantumMaterials.HanFlowFinder
 w:QuantumMaterials.HanFlowZip
@@ -1393,6 +1394,7 @@ w:ahkohd.switch
 w:AdaLang.Alire
 w:AtharvGogia.Circularity
 w:APITestCenter.APITestCenter
+w:AlienHub.NetCheck
 w:AkshayNikhare.RealtimeClipboard
 w:alymurtza.Mascot
 w:Aquashot.Aquashot
@@ -2645,7 +2647,9 @@ w:Microsoft.WindowsInstallationAssistant
 w:Microsoft.FSLogix
 w:Microsoft.RemoteDesktopMMRService
 w:Microsoft.HwpConverter
+w:Microsoft.VisualStudio.Community.Insiders
 w:Microsoft.VisualStudio.Extensions.TypeScript
+w:Microsoft.VisualStudio.Enterprise.Insiders
 w:Microsoft.WindowsADK
 w:Microsoft.MouseandKeyboardCenter
 w:Microsoft.MouseWithoutBorders
@@ -2803,6 +2807,7 @@ w:Mstrx.NoKill
 w:mdyna.mdyna
 w:Miro.Miro
 w:marcelotrevisani.zoio
+w:MouseOS.MouseOS
 w:MoeruAI.AIRI
 w:Monghoul.Monghoul
 w:MusicBrainz.Picard
@@ -4564,6 +4569,7 @@ w:leonsnajdr.sast
 w:lemueldls.mnemo
 w:lemueldls.typbase
 w:LudoTechnologies.Hiroba
+w:LaurentVolff.Cuty_SSH
 w:LouisHinchliffe.HardwareMon
 w:Lunascape.Phoebe
 w:LEGO.MindstormsEduEV3Classroom
@@ -5028,7 +5034,6 @@ w:TeXnicCenter.TeXnicCenter
 w:TourBox.TourBoxConsole
 w:Trigone.SystemMonitor
 w:ThinkAny.CodeAny
-w:timschneeb.GalaxyBudsClient
 w:Tachosys.digiConnect
 w:Tachosys.digiCardResort
 w:Tachosys.digiCentralArchiveSync
@@ -5409,6 +5414,7 @@ w:WinUAE.WinUAE
 w:wahao.Electron_iGot
 w:Winlink.WinlinkExpress
 w:Wind.WindFinancialTerminal
+w:WaseemAnjum.Plinth
 w:Wondermove.SkuberPlusClient
 w:WrzDJ.WrzDJ_Bridge
 w:WixPie.WixPie
@@ -5488,6 +5494,7 @@ w:Webyog.SQLyogCommunity
 w:WorksMobile.NAVERWORKS
 w:WSDOT.BridgeLink
 w:WingetEasy.WingetEasy
+w:W3IR.Browser
 w:Wozhi.WizNote
 w:WritingMate.AIDictation
 w:WorksConverter.MicrosoftWorksFileConverter
