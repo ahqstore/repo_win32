@@ -366,10 +366,12 @@ w:QymIsTech.QymCAD
 w:Qisuk.ShortCutTool
 w:QuintonReeves.RedEclipse
 w:Quantum_suite_org.QuantumVault
+w:QuantumMaterials.HanFlowCut
 w:QuantumMaterials.HanFlowCap
 w:QuantumMaterials.HanFlowFinder
+w:QuantumMaterials.HanFlowImage
+w:QuantumMaterials.HanFlowPlayer
 w:QuantumMaterials.HanFlowZip
-w:Quicken.Quicken
 w:Quark.QuarkXPressDocumentConverter
 w:Quark.QuarkUpdate
 w:QMK.QMKToolbox
@@ -406,6 +408,7 @@ w:Qobuz.Qobuz
 w:BrowserStack.BrowserStackLocal
 w:Bionus.Imgbrd_Grabber
 w:BespokeSynth.BespokeSynth
+w:bernaljeanp.USBoot
 w:BuilderIO.BuilderIO
 w:BambooMintKey.BambooMintKey
 w:B_trust.BISS
@@ -1349,6 +1352,7 @@ w:Ashfaaq18.OpenNetMeter
 w:AccessData.RegistryViewer
 w:AlexKaul.Freeter
 w:awawa_dev.HyperHDR
+w:axchisan.LostAndPrompt
 w:arnab825.MissionControl
 w:Aofusa.Veil
 w:AngusJohnson.ResourceHacker
@@ -1622,6 +1626,7 @@ w:Fossorial.Pangolin
 w:Froststrap.Froststrap
 w:FlipperDevicesInc.qFlipper
 w:FTB.App
+w:fxd_gif.VibeDesk
 w:Freedom.Freedom
 w:FrontApp.Front
 w:f3d_app.f3d
@@ -2685,6 +2690,7 @@ w:mmalmi.nostr_vpn
 w:MarcoGomiero.FeedFlow
 w:Multica.MulticaDesktop
 w:MPI.ELAN
+w:Multifactor.Multifactor
 w:MLMGames.VeloDown
 w:moshfeu.y2mp3
 w:mikhalchankasm.OfficeLiveMCP
@@ -3607,7 +3613,6 @@ w:Nvidia.GeForceNow
 w:Nvidia.PersonalAIRouter
 w:Nvidia.PhysX
 w:Nvidia.RTXVoice
-w:Nvidia.PAIR
 w:Nvidia.PhysXLegacy
 w:NetSarangComputer.PortX
 w:NachoSC.ScreenTuner
@@ -4033,10 +4038,12 @@ w:SoftOrbits.ExcelPasswordRecovery
 w:SoftOrbits.MSGToEMLConverter
 w:SoftOrbits.QFXToPDFConverter
 w:SoftOrbits.PhotoStampRemover
+w:SoftOrbits.MSGToPDFConverter
 w:SoftOrbits.OutlookAttachmentExtractor
 w:SoftOrbits.SketchDrawer
 w:SoftOrbits.DuplicatePhotoFinder
 w:SoftOrbits.AutoVideoRedactionSoftware
+w:SoftOrbits.EMLToPDFConverter
 w:SoftOrbits.PSTRepairTool
 w:SoftOrbits.CorruptedSSDRecoveryTool
 w:SoftOrbits.OutlookPSTPasswordRecovery
@@ -4997,6 +5004,7 @@ w:TrackerSoftware.PDF_XChangeViewer
 w:TrackerSoftware.PDF_XChangeEditor
 w:TrackerSoftware.PDF_XChangeStandard
 w:TrackerSoftware.PDF_XChangePRO
+w:Terrastruct.D2
 w:Trimble.TrimbleConnect
 w:Trimble.SketchUpViewer
 w:Terminals.Terminals
@@ -5038,6 +5046,7 @@ w:TeXnicCenter.TeXnicCenter
 w:TourBox.TourBoxConsole
 w:Trigone.SystemMonitor
 w:ThinkAny.CodeAny
+w:Taheri_meisam.Shoji
 w:Tachosys.digiConnect
 w:Tachosys.digiCardResort
 w:Tachosys.digiCentralArchiveSync
@@ -5264,7 +5273,9 @@ w:OpenDCL.Runtime
 w:OpenDCL.Studio
 w:OwenMarshall.PerlPrimer
 w:Octelium.Octops
+w:Octelium.Octelium
 w:Octelium.Octeliumctl
+w:Octelium.OcteliumDesktop
 w:Owu.WSLDashboard
 w:Ombrelin.PlexRichPresence
 w:Ombrelin.PandocGui
@@ -5425,6 +5436,7 @@ w:WrzDJ.WrzDJ_Bridge
 w:WixPie.WixPie
 w:Wisedu.CAT
 w:WhosOn.WhosOnDesktopClient
+w:WindInput.WindInput
 w:w4po.ExplorerTabUtility
 w:WaveApp.Reelloft
 w:wire.wire
