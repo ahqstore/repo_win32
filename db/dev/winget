@@ -704,6 +704,7 @@ w:charles_lindecker.bloodborne_legendary_run
 w:Cribl.CriblEdge
 w:ChristianHohnstadt.xca
 w:cyz_yt.OrkaPlayer
+w:cyz_yt.OrkaNote
 w:ClickPOS.ClickPOSProxy
 w:CoreyButler.NVMforWindows
 w:californiaAlmonds.Auricle
@@ -810,6 +811,7 @@ w:Codeby.RIGStats
 w:Chadsoft.CTools
 w:cLLeB.Gear
 w:CCsGlobal.Flitdrop
+w:Coolbreeze88.Electrik
 w:Columnar.dbc
 w:cjerrington.net_check
 w:cccadet.omni_sql
@@ -987,6 +989,7 @@ w:ChaosRecipeEnhancer.ChaosRecipeEnhancer
 w:Convertilla.Convertilla
 w:CompuTec.AppEngine
 w:Coremail.CMClient
+w:Clovis500c.Legato
 w:CozyCloud.CozyDrive
 w:CCPGames.EVEOnline
 w:CometNetwork.BitComet
@@ -1108,6 +1111,7 @@ w:AwesomeDog.MaxLaunchpad
 w:AstroComma.AstroGrep
 w:arvindell.SessionGraph
 w:Argotronic.ArgusMonitor
+w:AstraLabs.Quo
 w:AbhishekChandra.Blindspot
 w:Agisoft.TextureDeLighter
 w:ABCx3.MovieCat
@@ -1405,6 +1409,7 @@ w:alexkim205.g_desktop_suite
 w:AgentSeal.CodeBurnMenubar
 w:AirExplorer.AirExplorer
 w:Arylmera.TokenDashboard
+w:AryaSharma.Bunbun
 w:Avinashkumar8694.ZeroMDroid
 w:Avinashkumar8694.FabrixlyCamSharing
 w:AryaPaw.Voxely
@@ -1670,6 +1675,7 @@ w:Frameio.FrameioDrive
 w:FULI.PhoXoSee
 w:feugy.melodie
 w:FileVoyager.FileVoyager
+w:FrameScale.FrameScaleAI
 w:FounderType.FounderType
 w:Fing.Fing
 w:fjsoft.MyPhoneExplorer
@@ -3052,6 +3058,7 @@ w:Evoelsewhere.EvoHarness
 w:EDILabs.Sagt
 w:EMCO.UnlockIT
 w:EnvBox.Aura
+w:EvgLans.ScreenChick
 w:ExacqTechnologies.exacqVisionClient
 w:evsar3.sshfs_win_manager
 w:eToro.Delta
@@ -3548,6 +3555,7 @@ w:NCHSoftware.WavePad
 w:NCHSoftware.Crescendo
 w:NCHSoftware.VideoPad
 w:NCHSoftware.MixPad
+w:Nebur692.MeshCentralClient
 w:NetSentinel.NetSentinel
 w:NetaGigSystems.CommandDictateFree
 w:Niklas2233.CarBudget
@@ -4063,19 +4071,32 @@ w:scarletjess77.Kova
 w:Sohu.SHPlayer
 w:SoftOrbits.FolderPasswordProtector
 w:SoftOrbits.IMAPToIMAPEmailMigrationTool
+w:SoftOrbits.QIFToQBOConverter
+w:SoftOrbits.PSTToPDFConverter
+w:SoftOrbits.DigitalPhotoSuite
 w:SoftOrbits.ZIPPasswordRecovery
+w:SoftOrbits.AIPhotoEditor
+w:SoftOrbits.PCOptimizerSoftware
 w:SoftOrbits.AIPhotoCulling
+w:SoftOrbits.USBDriveEncryption
+w:SoftOrbits.CSVToVCFConverter
 w:SoftOrbits.PSTAndOSTViewerForOutlook
+w:SoftOrbits.OutlookDuplicateRemover
 w:SoftOrbits.PDFToCSVConverter
 w:SoftOrbits.PDFPasswordRecovery
 w:SoftOrbits.MBOXToPDFConverter
+w:SoftOrbits.MBOXViewerTool
 w:SoftOrbits.BatchPictureResizer
 w:SoftOrbits.ExcelPasswordRecovery
 w:SoftOrbits.MSGToEMLConverter
+w:SoftOrbits.PasswordRemoverToolForPowerPoint
+w:SoftOrbits.PictureDoctor
 w:SoftOrbits.QFXToPDFConverter
 w:SoftOrbits.PhotoStampRemover
 w:SoftOrbits.MSGToPDFConverter
+w:SoftOrbits.CSVToPDFConverter
 w:SoftOrbits.OutlookAttachmentExtractor
+w:SoftOrbits.FlashDriveRecovery
 w:SoftOrbits.SketchDrawer
 w:SoftOrbits.SayOnce
 w:SoftOrbits.DuplicatePhotoFinder
@@ -4084,6 +4105,7 @@ w:SoftOrbits.EMLToPDFConverter
 w:SoftOrbits.PhotoRetoucher
 w:SoftOrbits.PSTRepairTool
 w:SoftOrbits.CorruptedSSDRecoveryTool
+w:SoftOrbits.NSFToPSTConverterTool
 w:SoftOrbits.OutlookPSTPasswordRecovery
 w:SoftOrbits.PSTToMBOXConverter
 w:Selur.Hybrid
@@ -4534,6 +4556,7 @@ w:Smogon.PokemonShowdown
 w:SEA.OssAccess
 w:Stardock.Start10
 w:Stardock.Curtains
+w:Savoreux.Winsta
 w:stackless.stackless
 w:SujithSoft.SConverter
 w:Sonocent.AudioNotetaker
@@ -4658,6 +4681,7 @@ w:LSXPrime.ProseFlow
 w:LeeorNahum.Diffscroll
 w:Liquibase.Liquibase
 w:LoreoInc.Loreo
+w:LahaiRoi.MDNote
 w:LibgenApps.LibgenDesktop
 w:LifetimeLabs.PrivacyNotes
 w:LibreWolf.LibreWolf
@@ -4973,6 +4997,7 @@ w:TSDuck.TSDuck
 w:TRUSTSING.iMonitor
 w:TRUSTSING.iDefender
 w:titinko.utsu
+w:Theonefolio.Ravkit
 w:TeamCharLS.NetpbmWicCodec
 w:Thegrideon.AccessForensics
 w:ThomazMoura.SpotlightDimmer
@@ -5221,6 +5246,7 @@ w:Oxyde.Oxyde
 w:OpenStreetMap.Josm
 w:OpenBoxLab.RaiDrive
 w:OneSpan.DIGIPASSeIDPlugin
+w:ozkancirak.Ration
 w:OpenSC.OpenSC
 w:OpenEducationFoundation.OpenBoard
 w:Oracle.VirtualBox
@@ -5239,6 +5265,7 @@ w:OctopusDeploy.Tentacle
 w:OctopusDeploy.Server
 w:OxfordUniversityPressELT.OxfordLearnersBookshelf
 w:OkuFlow.OkuFlow
+w:OkuFlow.OkuRead
 w:o2sh.onefetch
 w:OSSEC.OSSECAgent
 w:OpenCPN.OpenCPN
