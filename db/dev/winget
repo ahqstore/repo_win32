@@ -1194,7 +1194,6 @@ w:Azul.IcedTea_Web
 w:ArtCraft.DeckCraft
 w:ArtCraft.GridCraft
 w:ArtCraft.FilmCraft
-w:ArtCraft.DesignCraft
 w:ArtCraft.CraftAnything
 w:ArtCraft.TextureCraft
 w:ArtCraft.MaterialCraft
@@ -5440,6 +5439,7 @@ w:WhoElse.Ping
 w:wesmar.WSA_Next
 w:WACUP.WACUP
 w:Win32diskimager.win32diskimager
+w:wcksnrdn.flipfile
 w:Wiesemann_Theis.WuTility
 w:Wiesemann_Theis.Com_PnP
 w:Wiesemann_Theis.USB_Redirector
@@ -6351,6 +6351,7 @@ w:yang991178.fluent_reader
 w:YesLogic.Prince
 w:Yuchen95.LucidDesk
 w:YelovSK.Dameview
+w:YashwanthKamireddi.Skykeep
 w:YoYoGames.GameMaker.Studio.2
 w:Yandex.Music
 w:Yandex.Messenger
