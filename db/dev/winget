@@ -21,6 +21,7 @@ w:JoelJames.VoiceAssistForVerseVIEW
 w:Jitsi.Jitsi
 w:Jitsi.Meet
 w:JulienBlanchon.Xivly
+w:JerryLinLinLin.Sandvisor
 w:JPersson77.LGTVCompanion
 w:jvondev.apposition
 w:JumpCloud.PasswordManager
@@ -52,6 +53,7 @@ w:Jubler.App
 w:JuanPRG.HirePilot
 w:JuanP_G.MC_ServerLauncher
 w:jousse.pomodorolm
+w:jmelosegui.mosaico
 w:Jerryxf.TechNexus
 w:J3n5en.EnsoAI
 w:J3n5en.EnsoCode
@@ -73,6 +75,7 @@ w:JHWorks.ShowMeTheFile
 w:jgaa.WarSetup
 w:JORDAHL.JORDAHLEXPERT
 w:JORDAHL.JDSD
+w:JohnG_404.LauncherAPP
 w:JeffreyPfau.mGBA
 w:JimRadford.SuperPuTTY
 w:JiesiMa.WaveSubs
@@ -260,6 +263,7 @@ w:GISInternals.GDAL
 w:GrafanaLabs.k6
 w:GrafanaLabs.Alloy
 w:GrafanaLabs.k6Studio
+w:GTRows.MonitorSnap
 w:Guilded.Guilded
 w:gaerae.PlayPets
 w:gurnec.HashCheckShellExtension
@@ -351,7 +355,11 @@ w:gdiObjects.Perspective
 w:GPAC.GPAC
 w:Graphviz.Graphviz
 w:Golde.PurplePen
+w:Green18Enterprises.HEICExplorerThumbnailsAndPreview
+w:Green18Enterprises.WPDExplorerThumbnailsAndPreview
 w:Green18Enterprises.SVGExplorerThumbnailsAndPreview
+w:Green18Enterprises.PSDExplorerThumbnailsAndPreview
+w:Green18Enterprises.ExplorerThumbnailsAndPreview
 w:Glodon.CADReader
 w:GuardianEye.GuardianEye
 w:GlyphrStudio.Desktop
@@ -362,13 +370,16 @@ w:GarrettStimpson.Torflix
 w:GrainIntelligence.Grain
 w:gabrielolvv.Ghostclip
 w:gabrielolvv.MouseModes
+w:Geslar.VezarServer
 w:Geslar.Vezar
 w:GOG.Galaxy
 w:qwerty_fr.qwerty_fr
 w:QNapi.QNapi
 w:QuestCompendium.QuestCompendium
 w:QPDF.QPDF
+w:QRNSystems.Boomsy
 w:Quora.Poe
+w:QuietIntelligence.InterviewWhisperer
 w:qivarnq3g.Gonavo
 w:Qingfeng.HeyboxAccelerator
 w:Qingfeng.HeyboxChat
@@ -516,6 +527,7 @@ w:BUT.NetfoxDetective
 w:Brinno.BrinnoVideoPlayer
 w:Brinno.BrinnoConnect
 w:BYOND.BYOND
+w:BenchMesh.BenchMesh
 w:Basswaves.Kinema
 w:Bdrive.RcloneView
 w:BRFTech.filex_app
@@ -772,8 +784,11 @@ w:ChristianGalla.AutoStartConfirm
 w:charles_lindecker.bloodborne_legendary_run
 w:Cribl.CriblEdge
 w:ChristianHohnstadt.xca
+w:cyz_yt.LANDrop
 w:cyz_yt.OrkaPlayer
+w:cyz_yt.OrkaPaint
 w:cyz_yt.OrkaNote
+w:cyz_yt.ISOCreator
 w:ClickPOS.ClickPOSProxy
 w:CoreyButler.NVMforWindows
 w:californiaAlmonds.Auricle
@@ -971,6 +986,7 @@ w:CodeSystems.TurboStudio
 w:Catacombae.HFSExplorer
 w:CatoNetworks.CatoClient
 w:Cairnea.Hedgerow
+w:Codexterous.lockd
 w:CoScreen.CoScreen
 w:CavemanSoft.CaveButler
 w:CrystalIDEASoftware.UninstallTool
@@ -1086,6 +1102,7 @@ w:Catenary.Catenary
 w:ChaosRecipeEnhancer.ChaosRecipeEnhancer
 w:ChinthanaSathyajith.QPaste
 w:Clevotec.CleverShim
+w:Colvia.Colvia
 w:Convertilla.Convertilla
 w:CompuTec.AppEngine
 w:Coremail.CMClient
@@ -1104,8 +1121,10 @@ w:CornellLabOfOrnithology.RavenContentEditor
 w:CornellLabOfOrnithology.RavenPro
 w:CornellLabOfOrnithology.RavenAnnotate
 w:Creallo.Atlas
+w:Copista.Copista
 w:Cognirush.MassImageCompressor
 w:Coderise.gpx_analyzer
+w:Cipherline.Cipherline
 w:Cocos.CocosDashboard
 w:clipocr.ClipOCR
 w:CardExchange.Press
@@ -1130,8 +1149,11 @@ w:caobinrg.electron_office_tools
 w:ChrisMcLennan.tmnl
 w:ChrisMcLennan.mixr
 w:ChrisMcLennan.mnml
+w:Cuibri.Cuibri
 w:Coinetic.CoineticAISecurity
+w:CursorHop.CursorHop
 w:Cal.Cal
+w:ChristianMusumeci.KeepMeOn
 w:Chill_Astro.Lamina
 w:Comodo.ComodoDragon
 w:code52.Carnac
@@ -1306,6 +1328,7 @@ w:ADInstruments.kuraCloudDesktop
 w:ADInstruments.LabChartReader
 w:Articulate.Articulate360
 w:Azul.IcedTea_Web
+w:ArtCraft.AniCraft
 w:ArtCraft.GridCraft
 w:ArtCraft.CraftAnything
 w:ArtCraft.EffectCraft
@@ -1339,6 +1362,7 @@ w:Auslogics.FileRecovery
 w:Auslogics.BitReplica
 w:AlexandrSubbotin.Cerebro
 w:AptiStock.AptiStockX
+w:AbhirajTulsyan.8thRank
 w:ActualBudget.ActualBudget
 w:AntiMicro.AntiMicro
 w:Aleab.Toastify
@@ -1826,6 +1850,7 @@ w:FellowInsights.Fellow
 w:FlowJo.FlowJo
 w:Fathom.Fathom
 w:frequency403.OpenSSHGUI
+w:FriendConnect.FriendConnect
 w:from104.UNIM
 w:from104.QCalc
 w:from104.SPIN
@@ -1866,6 +1891,7 @@ w:FileTally.FileTally
 w:FineBytes.MagicFileRenamer
 w:FreedomTerminal.Koegaki
 w:FlockFZ.Flock
+w:Fidpa.Saytrue
 w:Fontra.FontraPak
 w:FaizanAshiq.Tinysnap
 w:FACEITLTD.FACEITClient
@@ -1909,6 +1935,7 @@ w:Fenzhi.tagLyst
 w:FoundryLabs.Devbook
 w:fergus.WANWidgetForUniFi
 w:FortitudeOmnis.OmnisRouter
+w:Feridoun.SwitchUser
 w:Feridoun.MeetingRecorder
 w:Floweb.Floweb
 w:fotor.fotor
@@ -1946,6 +1973,7 @@ w:fzn0x.MixMusic
 w:Fangyuan025.Chaty
 w:Fei2411.DS_Bot
 w:FaFaRunner.FaFaRunner
+w:FusedMfg.SolidEdgeMcp
 w:FlowcatSoftware.Vandal
 w:FengZeng.Soia
 w:FixinLabs.YallRoad
@@ -1963,6 +1991,7 @@ w:fetacore.InfiniTex
 w:FNPrg.BookCAT
 w:FNPrg.CATVids
 w:FNPrg.CATraxx
+w:FelixSoftLabs.FelixIDEForPostgreSQL
 w:FeatherWallet.Feather
 w:Kesomannen.Gale
 w:KanakKholwal.Recast
@@ -2023,6 +2052,7 @@ w:Kongkong.AskLink
 w:k_affan_th.RightType
 w:kelibiao.kelibiao
 w:KuestenLogik.Bowire
+w:koulaxizis.orOS
 w:kayodante.Siphon
 w:k4if3ng.SelectBridge
 w:knst0.Reveal
@@ -2042,6 +2072,7 @@ w:Kataruna.Lemon
 w:KnifeLemon.Filee
 w:KoushikNaskar.InteractiveDataEditor
 w:kibalab.VRCLI
+w:Kodola.Ressac
 w:kulkamKakarot.DriveLens
 w:KalkanSoftware.Coilo
 w:KurtisLiggett.SimpleIPConfig
@@ -2177,8 +2208,10 @@ w:platwa.KanjiWidget
 w:Polyrhythm.GitRhythm
 w:Popokey.HL7SoupIntegrationHost
 w:Popokey.HL7Soup
+w:Piomio.Piomio
 w:PROSA.Log4View
 w:Picorims.wav2bar
+w:PerJohansson.ansicat
 w:pmqueiroz.Nova
 w:PrimeBuild.LightCrosshair
 w:PrimeBuild.TweakHub
@@ -2210,6 +2243,7 @@ w:pzielinski.pureplayer
 w:pzielinski.puredeck
 w:pzielinski.purequery
 w:pzielinski.purerequest
+w:Playspoon.StealthMission89
 w:Primesieve.Primesieve
 w:PreVeil.PreVeil
 w:pyRevit.pyRevit
@@ -2255,6 +2289,7 @@ w:PrintSplitter.PrintSplitter
 w:PDQ.PDQInventory
 w:PDQ.PDQDeploy
 w:Prey.Prey
+w:Przemotar.Mizar
 w:powertab.powertabeditor
 w:Pulsorb.Pulsorb
 w:ProtagonistLabs.FileLabs
@@ -2304,9 +2339,11 @@ w:PsyChonek.SqlPlanForDummies
 w:PicGuard.PicGuard
 w:PiusPP.Celestial
 w:purocean.YankNote
+w:PanoriStudio.PanoriStudio
 w:PrimePC.PrimeSearchBrowser
 w:PhilipGerke.Odassey
 w:PeterPawlowski.foobar2000
+w:Pathbeam.Pathbeam
 w:PerritoDeck.PerritoDeck
 w:Parresia.Speedy
 w:Parresia.GitSearcher
@@ -2330,9 +2367,11 @@ w:PawelPsztyc.AdvancedRestClient
 w:PromecSystems.Bottleneck
 w:PatchMyPC.PatchMyPC
 w:ProsoftEngineering.DataRescue
+w:pengstem.NetdiskGo
 w:Postbox.Postbox
 w:PerfectWorld.TowerOfFantasy
 w:PerfectWorld.SteamChina
+w:PearlOrganisation.PRSXAOne
 w:Potato.Browser
 w:PreSonus.UniversalControl
 w:PowTools.FileShredder
@@ -2351,6 +2390,7 @@ w:PowerSoftware.PowerISO
 w:Patina.Patina
 w:PVsyst.PVsyst
 w:Pluxia.QuestPump
+w:PedroRuedas.LiquidGlassDock
 w:prefix_dev.pixi
 w:Phoner.PhonerLite
 w:paralellterminal.PATerminal
@@ -2363,6 +2403,7 @@ w:Psychotoxical.Psysonic
 w:PaloAltoNetworks.PrismaAccessBrowser
 w:Prezi.PreziClassic
 w:PoBruno.Klip
+w:Pegasun.SystemUtilities
 w:PrestoSoft.ExamDiff
 w:Polyv.PolyvDirector
 w:Polyv.PolyvLiveCommunity
@@ -2411,6 +2452,7 @@ w:PassMark.PerformanceTest
 w:PassMark.BatteryMon
 w:PassMark.OSForensics
 w:PassMark.KeyboardTest
+w:PadtopSoftware.Padtop
 w:Proxyman.Proxyman
 w:PrivaSphere.OutlookAddIn
 w:PDFgear.PDFgear
@@ -2456,10 +2498,12 @@ w:Provix.Provix
 w:Progravity.Progravity
 w:PrismShadow.PenguinHarness
 w:psb140306.star_zip
+w:PrautoForge.QuestionnaireAutopilot
 w:Pantaray.QSetup
 w:PantherSoft.MemoraPhotoOrganizer
 w:Plicbox.Plicbox
 w:Parallax373.Messy
+w:Phinomenon.PhiBrowser
 w:pyfa.pyfa
 w:Plenom.kuandoHUB
 w:Plenom.kuandoIn_A_Call
@@ -2481,6 +2525,7 @@ w:PaperCutSoftware.GhostTrap
 w:PaperCutSoftware.MobilityPrint
 w:pixivInc.VRoidStudio
 w:3T.3T
+w:3DBox.3DBox
 w:3TSoftwareLabs.Robo3T
 w:3d_io.Exr_IO
 w:360.360DocProtect
@@ -2553,6 +2598,8 @@ w:MicrInc.Micr
 w:MachFramework.Mach
 w:Mega.MEGASync
 w:MySky.EntraPassWeb
+w:MeshWatch.SyslogWatch
+w:MeshWatch.Console
 w:murgatt.recode_converter
 w:MyOTGO.MyOTGO
 w:MoheshwarAmarnathBiswas.UsefulToolsForWindows
@@ -2572,6 +2619,7 @@ w:martinchrzan.ColorPicker
 w:mi0bot.Thetis
 w:MartinBresson.Executor
 w:MochiBullet.orb
+w:MilindSoni.OpenMausBot
 w:MoonlightOS.Helios
 w:mscststs.LANService
 w:MartinDvorak.MindForger
@@ -2976,6 +3024,7 @@ w:MoonlightGameStreamingProject.Moonlight
 w:myagmb28Dev.WindexBar
 w:MET.MCAD2026
 w:MET.MECHCAD
+w:melowmolly2.InkFolio
 w:mellobacon.scpterminal
 w:MuhammadMoniruzzaman.SNapp
 w:MakPr016.zyguard
@@ -3002,6 +3051,7 @@ w:Meta.Oculus
 w:Meta.QuestRemoteDesktop
 w:MoganLab.Mogan
 w:Maniw1234.Flick
+w:moononnn.Jiegetu
 w:MoonchildProductions.PaleMoon
 w:mRemoteNG.mRemoteNG
 w:MichalTrojnara.Stunnel
@@ -3010,6 +3060,7 @@ w:MindMapVault.MindMapVaultFOSS
 w:MCHOSE.MCHOSEHUB
 w:MatthijsGroen.Geppetto
 w:mayankgujrathi.vocoflow
+w:MickaelMancini.Shotoshot
 w:Mun1to.winshotx
 w:Mun1to.TaskbarGroupsFluent
 w:MarcoML.ml_player
@@ -3321,6 +3372,7 @@ w:Emulationstation.Emulationstation
 w:EmDiSoftware.SimplPlayer
 w:EmDiSoftware.SimplNote
 w:Epilogue.EpilogueOperator
+w:Euiyun.FolderAI
 w:eddyuk.NumPaDeck
 w:ElgibeSolutions.MarkdownViewer
 w:ElJoshua08.KeyForge
@@ -3361,6 +3413,7 @@ w:EmoteInteractive.RemoteMouse
 w:EPOS.EPOSConnect
 w:ECSoftware.eWriter
 w:EagleSpirit.Perch
+w:extelonlabs.SimpleTemp
 w:Eistee82.Keylegend
 w:EZBSystems.UltraISO
 w:EZBSystems.EasyBoot
@@ -3413,6 +3466,7 @@ w:EclipseFoundation.Mosquitto
 w:EclipseFoundation.SUMO
 w:EpicArtandSound.Screenshot42
 w:eeyzs1.DevWit
+w:Elmatajer.Studio
 w:erkemoz.PDFToolkit
 w:erkemoz.ChannelAnalytics
 w:EVEIPH.EVEIPH
@@ -3451,6 +3505,7 @@ w:Resolume.Arena
 w:rocksdanister.LivelyWallpaper
 w:REALiX.HWiNFO
 w:Ruanmei.Qiyu
+w:RemoteMyDesktop.RemoteMyDesktop
 w:raphamorim.rio
 w:RALIST.WriterStudio
 w:RIA.eIDsoftware
@@ -3477,6 +3532,7 @@ w:rgdevment.LinkUnbound
 w:rgdevment.CoPanda
 w:Runebook.Tome
 w:Rozumio.Rozumio
+w:Ringoacid.AnimatedImageViewer
 w:rcmaehl.MSEdgeRedirect
 w:RPTools.MapTool
 w:RPTools.TokenTool
@@ -3536,12 +3592,15 @@ w:RyensX.OpenCodex
 w:Rokkr.Rokkr
 w:Retroshare.Retroshare
 w:Relic.Relic
+w:Rustgram.Rustgram
 w:Renode.Renode
+w:Repevo.MacroRecorder
 w:Renoise.Renoise
 w:RaiTechnology.RaiMdApi
 w:RaiTechnology.RaiMS
 w:RiverEdgeVentures.Softspoken
 w:Razee4315.Paperwren
+w:Razee4315.Paperling
 w:R_Hatim.Scry
 w:Romanitho.Winget_AutoUpdate
 w:Rakudo.Rakudo
@@ -3591,6 +3650,7 @@ w:RonyShapiro.PasswordSafe
 w:Riiid.pollapo
 w:RoonLabs.RoonBridge
 w:Reelary.Reelary
+w:Recordist.Recordist
 w:renderdrx_cmd.saintmeter
 w:RussMckendrick.TokenUse
 w:RicardoFrantz.pdf_next
@@ -3688,6 +3748,7 @@ w:RadioSky.Spectrograph
 w:rus.zip
 w:RabbitCompany.Passky
 w:Roethlar.Songr
+w:Rattlery.rtly
 w:RobertasTa.Skaitykle
 w:RobertasTa.Diktuokle
 w:RobertasTa.SpeakDream
@@ -3707,6 +3768,7 @@ w:Vitals.Vitals
 w:vcmi.vcmi
 w:Voltius.Voltius
 w:venipa.ytmdesktop
+w:VellumWorks.Markwell
 w:ViCon.viflow
 w:VincentL.Harmony
 w:VisualParadigm.VisualParadigm
@@ -3761,9 +3823,11 @@ w:var_gg.gitwink
 w:VaclavJedlicka.ProfiCAD
 w:Veeam.VeeamAgent
 w:VoyagerX.Vrew
+w:VoltKraft.WarThunderMapHelper
 w:v2RayTun.Windows
 w:Vertexshare.HEICFileConverter
 w:Vertexshare.WebpConverter
+w:Voltura.HardTop
 w:Voltura.Air
 w:vantoan1511.Orbit
 w:vantoan1511.TableView
@@ -3800,6 +3864,7 @@ w:VladyslavFedoniuk.BackupKit
 w:VladyslavFedoniuk.FTPie
 w:Vogan.TinyCodes
 w:Virtualtech.AccessWatch
+w:VictorGordan.StandMate
 w:VRCX.VRCX
 w:VeyonSolutions.Veyon
 w:ViewSonic.AirSyncSender
@@ -3810,6 +3875,7 @@ w:VisionAid.IvonaVoicePack.English.American
 w:VisionAid.IvonaVoicePack.English.British
 w:Valyreon.Subloader
 w:VirtualGL.TurboVNC
+w:valuex_creative.WindowsAIQuotaBar
 w:VGN.VGNHUB
 w:VOWSoft.iBackupBot
 w:Vial.Vial
@@ -3851,6 +3917,7 @@ w:NewGenerationAcademy.NGADesktop
 w:NEXORA.SALVAGE
 w:NitrokeyGmbH.Nitropy
 w:NitrokeyGmbH.Nitrokey_App
+w:NetbeastGaming.Netbeast
 w:NICESoftware.AmazonDCVSessionManagerAgent
 w:NICESoftware.AmazonDCVClient
 w:NICESoftware.AmazonDCVVirtualDisplay
@@ -3859,6 +3926,8 @@ w:Nurkamol.SeoAudit
 w:nullCarbon.RevitExport
 w:NoVirusThanks.USBRadar
 w:NoVirusThanks.SysHardener
+w:NeuralFoundry.OpenLiteSpeed
+w:NeblinaSystems.RawTime
 w:nzbfast.nzbfast
 w:Nodist.Nodist
 w:NativeSoft.NativeRest
@@ -4020,6 +4089,7 @@ w:Nanamiiiii.afunix_agent
 w:NodirTemirkhodjaev.FortFirewall
 w:Nextcloud.Office
 w:Nextcloud.NextcloudDesktop
+w:NoBsDL.NoBsDL
 w:namazso.PawnIO
 w:namazso.SecureUXTheme
 w:NTXM.BrowserMini
@@ -4046,6 +4116,7 @@ w:NSIS.NSIS
 w:Nemu_x.SlothClash
 w:Nemu_x.SwissKnifeGraph
 w:Navitel.NavitelDvrPlayer
+w:NSS.MySwitcher
 w:NextITComputers.CyberProt
 w:NextITComputers.StasherX
 w:nklab.Kollema
@@ -4058,6 +4129,7 @@ w:NI.ni_serial
 w:NI.ni_systemconfiguration
 w:NI.ni_pxiplatformservices
 w:nathancorvussolis.corvusskk
+w:Nardeboon.Nardeboon
 w:Nulana.Remotix
 w:Nbauma109.JDGUIDuo
 w:NexDM.NexDM
@@ -4081,6 +4153,7 @@ w:ncyxie.Notepad_DOT_Qt
 w:NASS.Wrok
 w:nzbget.nzbget
 w:NimbusWeb.NimbusNote
+w:Nockawa.NockMon
 w:Novacura.FlowServerManager
 w:Novacura.WindowsClient
 w:Novacura.FlowStudio
@@ -4169,9 +4242,11 @@ w:InnovationTrigger.PDFluent
 w:ItayCohen.CodexWinBar
 w:Insco.PicGuard
 w:IDRIX.VeraCrypt
+w:IsmayilIsayev.DataForge
 w:InFlowPayAI.InFlow
 w:ImJustIvaan.MinimalClock
 w:Intuto4u.Multilo
+w:ibrahim0enes.PcSaglikAsistani
 w:Insomnia.Insomnia
 w:ip3ngi.LobbyLookup
 w:iSpring.iSpring
@@ -4304,6 +4379,7 @@ w:IJHack.QtPass
 w:IZArc.IZArcCommandLineAddon
 w:IZArc.IZArc
 w:ISaicargI.LumiSound
+w:InformPP.PlanetXLite
 w:IBESoftware.HelpNDoc
 w:Iriun.IriunVR
 w:Iriun.IriunWebcam
@@ -4316,6 +4392,7 @@ w:ImaginationTech.PVRTexTool
 w:InferenceHub.InferenceHub
 w:InterlinkGlobal.Interly
 w:InspectDevTools.Inspect
+w:Ikis.IkisBot
 w:Starpine.Screenbox
 w:Seagate.SeaTools
 w:Syntevo.SmartGit
@@ -4400,6 +4477,7 @@ w:SuperDaveLab.LedgerSprout
 w:syndicode.iNFekt
 w:stratusadv.constellation
 w:Surfshark.Surfshark
+w:SPQRK.PraxChat
 w:Synthesia.Synthesia
 w:SynrgStudio.STLRenderer
 w:snakefoot.snaketail
@@ -4419,6 +4497,7 @@ w:Sekans.Sekans
 w:SnipeGroupLimited.Snipe
 w:SFLinux.Jami
 w:Scighost.Starward
+w:S4E.Openness
 w:SFXTechInnovation.SimpleFixAI
 w:SimonG4ELI.WorldMap
 w:SimonG4ELI.SDR_Television
@@ -4449,7 +4528,9 @@ w:SouthRiverTechnologies.WebDrive
 w:scarletjess77.Kova
 w:Sohu.SHPlayer
 w:SoftOrbits.FolderPasswordProtector
+w:SoftOrbits.HeicToJpgConverter
 w:SoftOrbits.IMAPToIMAPEmailMigrationTool
+w:SoftOrbits.RemoveLogoNow
 w:SoftOrbits.QIFToQBOConverter
 w:SoftOrbits.PSTToPDFConverter
 w:SoftOrbits.DigitalPhotoSuite
@@ -4457,7 +4538,9 @@ w:SoftOrbits.ZIPPasswordRecovery
 w:SoftOrbits.AIPhotoEditor
 w:SoftOrbits.PCOptimizerSoftware
 w:SoftOrbits.AIPhotoCulling
+w:SoftOrbits.PrivacyProtectorForWindows11
 w:SoftOrbits.USBDriveEncryption
+w:SoftOrbits.MergePSTFiles
 w:SoftOrbits.CSVToVCFConverter
 w:SoftOrbits.PSTAndOSTViewerForOutlook
 w:SoftOrbits.OutlookDuplicateRemover
@@ -4468,17 +4551,23 @@ w:SoftOrbits.MBOXViewerTool
 w:SoftOrbits.BatchPictureResizer
 w:SoftOrbits.ExcelPasswordRecovery
 w:SoftOrbits.MSGToEMLConverter
+w:SoftOrbits.EMLViewer
+w:SoftOrbits.PDFMetadataRemover
 w:SoftOrbits.PasswordRemoverToolForPowerPoint
 w:SoftOrbits.PictureDoctor
+w:SoftOrbits.VCFToCSVConverter
+w:SoftOrbits.FileShredder
 w:SoftOrbits.QFXToPDFConverter
 w:SoftOrbits.PhotoStampRemover
 w:SoftOrbits.MSGToPDFConverter
 w:SoftOrbits.CSVToPDFConverter
 w:SoftOrbits.OutlookAttachmentExtractor
 w:SoftOrbits.FlashDriveRecovery
+w:SoftOrbits.MSGViewer
 w:SoftOrbits.SketchDrawer
 w:SoftOrbits.SayOnce
 w:SoftOrbits.DuplicatePhotoFinder
+w:SoftOrbits.TranscribeIt
 w:SoftOrbits.AutoVideoRedactionSoftware
 w:SoftOrbits.EMLToPDFConverter
 w:SoftOrbits.PhotoRetoucher
@@ -4615,9 +4704,11 @@ w:StevenCole.Coffee
 w:Superace.UPDF
 w:SM5BSZ.Linrad
 w:SrcBox.GKrellM
+w:sslTrus.CodeSign
 w:SicTerm.SicTerm
 w:SculptForge.SculptForge
 w:SoftwareHive.DiskSlice
+w:SoftwareHive.whereti
 w:SoftwareHive.SilentSilo
 w:Seonglae.Intuiter
 w:Seonglae.Screencast
@@ -4737,6 +4828,7 @@ w:sevagjb.PrintView3D
 w:smirsyad.Downtrail
 w:SBDevelopment.Medley
 w:Squirrels.AirParrot3
+w:stack1245.FitSize
 w:SosomLab.NexaMemKeeper
 w:SosomLab.NexaSQL
 w:SosomLab.NexaDir
@@ -4880,10 +4972,12 @@ w:SergeySerkov.TagScanner
 w:Stage5Tools.Translator
 w:sstraus.TUICommander
 w:skyjake.Lagrange
+w:Salivo.Salivo
 w:SethWalker.Camural
 w:SystweakSoftware.DuplicateFilesFixer
 w:ShreyamAdhikari.Markpad
 w:swisstopo.GeoSuite
+w:Skerrin.Skerrin
 w:StudioCiriello.TrackWizardStarter
 w:Skvetter.DevPod
 w:schemacrawler.schemacrawler
@@ -4916,6 +5010,7 @@ w:Seafile.Seadrive
 w:Seafile.Seafile
 w:shkbb.Lag
 w:SMARTTechnologies.SMARTMirror
+w:Sonnik.Pin
 w:shogixyz.ShogiGUI
 w:Sonos.Controller
 w:Sonos.S1Controller
@@ -4923,6 +5018,7 @@ w:SolaceSoftware.Cursors
 w:Scilab.Scilab
 w:Sammy949.glance
 w:Scalebrowser.Scalebrowser
+w:SnapApp.StepsRecorder
 w:SoftwareFreedomConservancy.QEMU
 w:Sinew.Enpass
 w:SoupBuild.Soup
@@ -5034,6 +5130,7 @@ w:SnapXL.SnapX
 w:Swarmfile.Desktop
 w:SourceGear.DiffMerge
 w:sakurai_youhei.qrrun
+w:SimonEggert.Opal
 w:StormShynn.DevFinder
 w:SawtoothSoftware.LighthouseStudio
 w:stacks.stacks
@@ -5132,6 +5229,7 @@ w:LSXPrime.ProseFlow
 w:LeonKasdorf.SEPAValidator
 w:LeeorNahum.Diffscroll
 w:LucaProtti.MicNap
+w:Luna.Luna
 w:Liquibase.Liquibase
 w:lklynet.Aurral
 w:LoreoInc.Loreo
@@ -5285,6 +5383,7 @@ w:LibreKAT.OciDeck
 w:Loxone.LoxoneConfig
 w:LadislavFoldyna.QLog
 w:LaurentPRenedeCotret.pandoc_plot
+w:LinhAnhDigital.LAWindows
 w:LAVANJV.vecdigilib
 w:LifeAt.LifeAt
 w:Laker.EasyPostman
@@ -5304,6 +5403,7 @@ w:LuigiElleBalotta.AIUsageNET
 w:12Port.12Port
 w:1lck.Lithe
 w:1lck.Viff
+w:1kB.Mockoon
 w:123.123pan
 w:1Zap.1Zap
 w:1IC.BPMN_RPAStudio
@@ -5319,6 +5419,7 @@ w:Traycer.Desktop
 w:tritant.MiniMediaEdit
 w:treealarm.OnvifSim
 w:TryHardStudios.Solo
+w:Temidayoxyz.Windocker
 w:Talkdesk.Callbar
 w:Tyrrrz.LightBulb
 w:termio.soft_jp.com.TermioWin
@@ -5332,6 +5433,7 @@ w:TheQtCompanyLtd.QtCreator
 w:TeleCode.TeleCode
 w:Tomotsugu_dev.Hindsight
 w:Thornvald.StellarTUI
+w:Taskly.Taskly
 w:Tobse.TurboDelete
 w:Turin.tmuxw
 w:TauriTavern.TauriTavern
@@ -5348,6 +5450,7 @@ w:TreasureData.TDAgent
 w:ThejeshK.Vyuha
 w:Taomee.Mole
 w:theIYD.coursehunt
+w:transporthummel.BloogBase
 w:TimeStored.QStudio
 w:TwintailTeam.TTL
 w:Tympanix.Electorrent
@@ -5376,6 +5479,7 @@ w:tattsun.easy_handoff
 w:trondage.PrinterStatus
 w:TERMINATORmdel101.MAUS
 w:Taskcade.Taskade
+w:Tomo214.KonturDraw
 w:Tricentis.NeoLoad
 w:TorProject.TorBrowser
 w:Tableau.Reader
@@ -5389,6 +5493,7 @@ w:TheCodeSaiyan.Loadout
 w:TekDT.SEZOY
 w:Trancy.TrancyAir
 w:tisun2.OofManager
+w:Typeclicker.Typeclicker
 w:Tsabo.ClipMate
 w:TextExpander.TextExpander
 w:Telerik.FiddlerPDFView
@@ -5398,6 +5503,7 @@ w:tastyworks.tastyworks
 w:tastyworks.tastytrade
 w:Testsmith.APISpector
 w:TomasBruckner.dbc
+w:TaskMenus.TaskMenus
 w:Tylergibbs1.Substrate
 w:TexasInstruments.TIConnect
 w:TexasInstruments.FusionDigitalPowerDesigner
@@ -5476,6 +5582,7 @@ w:Theonefolio.Ravkit
 w:TeamCharLS.NetpbmWicCodec
 w:Thegrideon.AccessForensics
 w:ThomazMoura.SpotlightDimmer
+w:TonyZedginidze.LibreCalculator
 w:TerminalWorks.TSPrintServer
 w:Tinn_R.Tinn_R
 w:TeamReadarr.Readarr
@@ -5495,6 +5602,11 @@ w:TheDocumentFoundation.LibreOffice
 w:Tailscale.Tailscale
 w:TeamProwlarr.Prowlarr
 w:Twinkstar.TwinkstarBrowser
+w:TryoneDigitalLabs.TRYCARE
+w:TryoneDigitalLabs.TRYMEDNEX
+w:TryoneDigitalLabs.TRYONEJURIS
+w:TryoneDigitalLabs.TRYRMOS
+w:TryoneDigitalLabs.TryOneERP
 w:Trelby.Trelby
 w:TortoiseHg.TortoiseHg
 w:TravisLane.SteamArtManager
@@ -5535,6 +5647,7 @@ w:Tencent.CodeBuddy
 w:Tencent.COSBrowser
 w:Tencent.QQPlayer
 w:TheServer_lab.DoScript
+w:TIALLA.Sweelia
 w:Tinix.Tinix
 w:THUnet.THUnet
 w:Takeshi.Sumifold
@@ -5554,6 +5667,7 @@ w:Trimble.SketchUpViewer
 w:Terminals.Terminals
 w:tieo.ruscal
 w:trinsic.okapi
+w:Tauro.ORION
 w:ThanhLe.RefiApp
 w:TunnelBear.TunnelBear
 w:TinyCraft.TinyRDM
@@ -5626,6 +5740,7 @@ w:t8y2.DBX
 w:therealpaulgg.ssh_sync
 w:TheZDaemonTeam.ZDaemon
 w:ToDesktop.ToDesktop
+w:tttza.Policy++
 w:TylerHats.SyncCrest
 w:TidyCustoms.Publii
 w:TGRMNSoftware.ViceVersaPro
@@ -5689,6 +5804,7 @@ w:Taiko2k.TauonMusicBox
 w:TristanEdwards.Codespace
 w:tibbo.ioninja
 w:Threadlines.Threadlines
+w:TimelineSoft.LinkLens
 w:Toit.Toit
 w:TheSaltyKorean.MarkdownStudio
 w:TomEhlertSoftware.Snapshot
@@ -5757,6 +5873,7 @@ w:OpenCPN.OpenCPN
 w:Orahu01.AeroWidget
 w:OCSInventoryNG.WindowsAgent
 w:OpiKula2877.AltWin
+w:OctocastStudio.OctocastStudio
 w:ovito.ovito_pro
 w:ovito.ovito_basic
 w:OnionShare.OnionShare
@@ -5811,6 +5928,7 @@ w:OpenUTV.OpenUTVDeps
 w:OBSProject.obs_amd_encoder
 w:Opticon.OPNCompanionApplication
 w:Overcaption.Overcaption
+w:OriginStack.OriginStack
 w:OpenExtract.OpenExtract
 w:OndrejSalplachta.AdvancedLogViewer
 w:OpenSMB.OpenSMB
@@ -5840,7 +5958,9 @@ w:Oniverse.Onicord
 w:OpenDCL.Runtime
 w:OpenDCL.Studio
 w:OwenMarshall.PerlPrimer
+w:Ommesh.Ommesh
 w:Open0.Open0
+w:OPBR.AgentArchive
 w:Orivon.Browser
 w:Octelium.Octops
 w:Octelium.Octelium
@@ -5875,6 +5995,7 @@ w:OrcaSVN.OrcaSVN
 w:OpenWebUI.OpenWebUI
 w:OmegaT.OmegaT
 w:OpenWhisperSystems.Signal
+w:OMegaEnterprise.Slashtype
 w:OMegaEnterprise.Yap
 w:Orkas_AI.Orkas
 w:Orynex.Orynex
@@ -5899,6 +6020,7 @@ w:OpenSight.FlashFXP
 w:OpenRGB.OpenRGBEffectsPlugin
 w:OpenRGB.OpenRGB
 w:OnelightCyber.XWinCode
+w:OnelightCyber.Aven
 w:opentrack.opentrack
 w:Wawtor.Aperio
 w:WiggleGrid.WiggleGrid
@@ -6154,6 +6276,7 @@ w:Der_Floh.videotoascii
 w:Der_Floh.VectorToCursor
 w:Der_Floh.CursorInstallerCreator
 w:drumplayer1234.Quantm
+w:dirmedmr_alt.AIAccessAuditor
 w:deepnight.LDtk
 w:DaimlerTruck.FleetboardCockpit
 w:Diladele.WebProxy
@@ -6169,6 +6292,7 @@ w:DevPossible.DesktopPossible
 w:derekwisong.datui
 w:developersu.ns_usbloader
 w:DataElement.DSHDesktop
+w:ds3owl.Keystamp
 w:ds3owl.IsleBar
 w:DiodeEditor.Diode
 w:Drawpile.Drawpile
@@ -6188,6 +6312,7 @@ w:dongdongbh.Mindwtr
 w:dotNetInstaller.dotNetInstaller
 w:DOSBox.DOSBox
 w:decipher.Capter
+w:djynnius.ferraus
 w:DigitalVolcanoSoftware.TaskCanvas
 w:DigitalVolcanoSoftware.TextCrawler
 w:DigitalVolcanoSoftware.HashTool
@@ -6343,6 +6468,7 @@ w:Dutchview.Flexwhere
 w:dev47apps.DroidCam
 w:dev47apps.DroidCamOBSPlugin
 w:dev47apps.DroidCamOBSClient
+w:DmytroAndriushchenko.LitePack
 w:Devlint.GitWand
 w:DavidMoore.IPFilterUpdater
 w:DigitalExtremes.Soulframe
@@ -6373,6 +6499,7 @@ w:devnoco.PWARuntime
 w:DISTRHO.Cardinal
 w:DH2iCompany.DxEnterprise
 w:DIYgod.Pinky
+w:DesktopDeck.DesktopDeck
 w:Doxim.StriataReader
 w:Dio.PureCodec
 w:Deep_Symmetry.beat_link_trigger
@@ -6388,6 +6515,17 @@ w:DavidNorgren.Mine_imator
 w:DG0JBJ.HDSDR
 w:DIG.PWAutoLogin
 w:DreamSourceLab.DSView
+w:Deskito.Net
+w:Deskito.Notes
+w:Deskito.Meeting
+w:Deskito.Print
+w:Deskito.Space
+w:Deskito.Diff
+w:Deskito.Measure
+w:Deskito.MQTT
+w:Deskito.Send
+w:Deskito.Expenses
+w:Deskito.Pulse
 w:DavidJoffe.DaveGnukem
 w:Dyad.Dyad
 w:Daum.PotPlayer
@@ -6459,13 +6597,16 @@ w:Doublebridge.ROSETTAeCTDViewer
 w:DeepSeek.DeepSeekHarness
 w:DeepSeek.DeepSeekHarnessDesktop
 w:dawg.dawg
+w:DeveloperLook.Staffic
 w:Devart.TMetric
 w:DaveEuson.Vibeflo
 w:diamondburned.Dissent
 w:DuckStudio.FufuTools
 w:DuckStudio.FCM
 w:DuckStudio.PinAction
+w:DaffaHarikhsan.ENotch
 w:DominikReichl.KeePass
+w:dexston.CapsLang
 w:DigitalDetective.DCode
 w:DavidRios.Remindr
 w:DavidSalvador.ShuttleSCP
@@ -6582,6 +6723,7 @@ w:HeartbeatChat.Heartbeat
 w:heptau.OmniDB
 w:hardbeat920.MonoCode
 w:HTH.TranslationManager
+w:HexPalace.HexPalace
 w:Hanselman.BabySmash
 w:HMS.eBuddy
 w:HMS.IxxatCanAnalyser
@@ -6620,6 +6762,7 @@ w:haneWIN.LLDPAgent
 w:haneWIN.NFSServer
 w:Hyperion.Hyperion
 w:Hurdle.Hurdle
+w:Huftek.PasteFlow
 w:HakuNeko.HakuNeko
 w:HighLevel.HighLevel
 w:hamidfzm.Glyph
@@ -6643,6 +6786,7 @@ w:hazeliscoding.Staypaw
 w:Hoardkin.Hoardkin
 w:hhhhhffd.Trayforge
 w:HalfBaked.HotPotatoes
+w:HeyAnurAI.Anur
 w:HarjjotSinghh.Helicon
 w:Hydraulic.Conveyor
 w:HenriWahl.Nagstamon
@@ -6668,6 +6812,7 @@ w:Hetman.RAIDRecovery
 w:houmain.GPUpad
 w:houmain.keymapper
 w:heartached.Noctis
+w:Higangssh.hyperbutler
 w:hrzlgnm.mdns_browser
 w:haberwooki.LiveCaptions
 w:hsingjui.Pilo
@@ -6695,6 +6840,7 @@ w:HopToDesk.HopToDesk
 w:HamRadioDeluxe.HamRadioDeluxe
 w:HassoStudio.Hasso
 w:hyeonbungi.sync_ai_clis
+w:Heronite.Heronite
 w:HandBrake.HandBrake
 w:Haivision.libsrt
 w:Hushwhale.CalmCalendar
@@ -6721,6 +6867,7 @@ w:Zendrhax.ZendrhaxLink
 w:zenolab124.Monet
 w:zenogrid.LoreLens
 w:ZSeven_W.OpenPencil
+w:Zeroflx.Vidzer
 w:Zimwiki.Zim
 w:ZenithSDR.ZenithSDR
 w:ZITAN.RELYR
@@ -6815,6 +6962,7 @@ w:Uptodown.UptodownClient
 w:ungive.MusicPresence
 w:unpaved028.ClipTyper
 w:UnexTechnologies.FixKon
+w:UptimeVanguard.ZephyrQL
 w:Unidata.NetCDF
 w:UniversityOfAmsterdam.JASP
 w:Unboom.Unboom
@@ -6880,7 +7028,6 @@ w:Xiaocai.MiniCADSee
 w:Xiaocai.MiniCADHome
 w:Xerox.WorkplaceCloudClient
 w:XMoto.XMoto
-w:XuruDragon.XuruVOIPClient
 w:XueshiQiao.NetstatCat
 w:XueshiQiao.PastePaw
 w:xeroz369.BKStudyDesk
@@ -6966,6 +7113,7 @@ w:YY.YYAudio
 w:YousefGhanem.Pebble
 w:yafp.ttth
 w:YACReader.YACReader
+w:YoussefAhmed.NumpadControl
 w:yuh_G.RikkaHub
 w:Yovancas.ClaudeBarWin
 w:YuniqueUnic.Callai
@@ -6998,6 +7146,7 @@ w:YoussefManssouri.DeskPilot
 w:Ylianst.MeshCommander
 w:2fa0.Xylring
 w:2harshpandey.ClipToast
+w:2j2h5.Sill
 w:2Fivers.Lastdrop
 w:2BrightSparks.UndeleteOnClick
 w:2BrightSparks.SyncBackFree
